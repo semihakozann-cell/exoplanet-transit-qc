@@ -38,7 +38,6 @@ The real-data workflow requires an authorized copy of the pilot archive. The rep
 1. Follow the [reproduction protocol](docs/reproduction.md) to verify the archive and the installed EXOTIC 4.3.1 release.
 2. Use `transit.replay check` to recompute the astrometric and photometric checks against the archived fit. Use `reduce` for a separate fit in a fresh directory.
 3. Use `transit.figures` to render separate figures. The original products remain intact.
-4. Record the hypothesis, decisions, inputs and software versions using the [PhenoBlast record profile](docs/records.md).
 
 The pilot contains observation-specific checks. Review the target, instrument, ephemeris, frame counts and selection criteria before adapting it to another observation.
 
