@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Cite this software alongside EXOTIC, the source observations and any scientific references used in your analysis."
+type: software
+title: "Exoplanet Transit QC"
+version: "0.1.0"
+authors:
+  - family-names: Kozan
+    given-names: Semiha
+repository-code: "https://github.com/semihakozann-cell/exoplanet-transit-qc"
+license: MIT
+keywords: [photometry, transits, EXOTIC, reproducibility]

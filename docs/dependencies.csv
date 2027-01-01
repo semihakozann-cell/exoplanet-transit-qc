@@ -1,0 +1,112 @@
+environment,package,version,expression_or_summary,classifier,license_file_count,review,source
+exotic,asteval,1.0.10,MIT,,1,metadata only,https://pypi.org/project/asteval/1.0.10/
+exotic,astroalign,2.6.2,MIT-like notice,,0,verify upstream,https://pypi.org/project/astroalign/2.6.2/
+exotic,astropy,6.1.7,BSD-3-Clause,BSD License,1,metadata only,https://pypi.org/project/astropy/6.1.7/
+exotic,astropy-iers-data,0.2026.12.28.0.32.20,BSD-3-Clause,,1,metadata only,https://pypi.org/project/astropy-iers-data/0.2026.12.28.0.32.20/
+exotic,astroquery,0.4.12,BSD-3-Clause,,1,metadata only,https://pypi.org/project/astroquery/0.4.12/
+exotic,backports.tarfile,1.2.0,MIT-like notice,MIT License,1,metadata only,https://pypi.org/project/backports.tarfile/1.2.0/
+exotic,barycorrpy,0.4.4,GPLv3,,1,review copyleft terms,https://pypi.org/project/barycorrpy/0.4.4/
+exotic,beautifulsoup4,4.15.0,MIT License,MIT License,1,metadata only,https://pypi.org/project/beautifulsoup4/4.15.0/
+exotic,bleach,6.4.0,Apache Software License,,3,metadata only,https://pypi.org/project/bleach/6.4.0/
+exotic,bokeh,3.6.3,BSD-like notice,BSD License,2,metadata only,https://pypi.org/project/bokeh/3.6.3/
+exotic,certifi,2026.11.20,MPL-2.0,Mozilla Public License 2.0 (MPL 2.0),1,review copyleft terms,https://pypi.org/project/certifi/2026.11.20/
+exotic,charset-normalizer,3.5.3,MIT,,1,metadata only,https://pypi.org/project/charset-normalizer/3.5.3/
+exotic,colorcet,3.2.1,CC-BY-4.0,,1,metadata only,https://pypi.org/project/colorcet/3.2.1/
+exotic,colour-demosaicing,0.2.6,BSD-3-Clause,OSI Approved,1,metadata only,https://pypi.org/project/colour-demosaicing/0.2.6/
+exotic,colour-science,0.4.6,BSD-3-Clause,OSI Approved,1,metadata only,https://pypi.org/project/colour-science/0.4.6/
+exotic,contourpy,1.3.3,BSD-like notice,BSD License,1,metadata only,https://pypi.org/project/contourpy/1.3.3/
+exotic,corner,2.3.0,BSD 2-Clause License,BSD License,1,metadata only,https://pypi.org/project/corner/2.3.0/
+exotic,cycler,0.12.1,BSD-like notice,BSD License,1,metadata only,https://pypi.org/project/cycler/0.12.1/
+exotic,Cython,3.3.2,Apache-2.0,,0,verify upstream,https://pypi.org/project/Cython/3.3.2/
+exotic,dill,0.4.1,BSD-3-Clause,BSD License,1,metadata only,https://pypi.org/project/dill/0.4.1/
+exotic,emcee,3.1.6,MIT,MIT License,1,metadata only,https://pypi.org/project/emcee/3.1.6/
+exotic,exotic,4.3.1,Proprietary metadata / Caltech 3 conditions,Other/Proprietary License,1,inspect wheel LICENSE,https://pypi.org/project/exotic/4.3.1/
+exotic,fonttools,4.69.1,MIT,,2,metadata only,https://pypi.org/project/fonttools/4.69.1/
+exotic,holoviews,1.19.1,BSD,BSD License,1,metadata only,https://pypi.org/project/holoviews/1.19.1/
+exotic,html5lib,1.1,MIT License,MIT License,1,metadata only,https://pypi.org/project/html5lib/1.1/
+exotic,idna,3.22,BSD-3-Clause,,1,metadata only,https://pypi.org/project/idna/3.22/
+exotic,ImageIO,2.39.0,BSD-2-Clause,,1,metadata only,https://pypi.org/project/ImageIO/2.39.0/
+exotic,importlib_metadata,10.2.0,Apache-2.0,,1,metadata only,https://pypi.org/project/importlib_metadata/10.2.0/
+exotic,imreg_dft,2.0.0,BSD,BSD License,1,metadata only,https://pypi.org/project/imreg_dft/2.0.0/
+exotic,jaraco.classes,3.4.0,MIT-like notice,MIT License,1,metadata only,https://pypi.org/project/jaraco.classes/3.4.0/
+exotic,jaraco.context,6.1.2,MIT,,1,metadata only,https://pypi.org/project/jaraco.context/6.1.2/
+exotic,jaraco.functools,4.6.0,MIT,,1,metadata only,https://pypi.org/project/jaraco.functools/4.6.0/
+exotic,Jinja2,3.1.6,BSD-like notice,BSD License,1,metadata only,https://pypi.org/project/Jinja2/3.1.6/
+exotic,jplephem,2.24,MIT,,1,metadata only,https://pypi.org/project/jplephem/2.24/
+exotic,keyring,25.7.0,MIT,,1,metadata only,https://pypi.org/project/keyring/25.7.0/
+exotic,kiwisolver,1.5.1,BSD-like notice,BSD License,1,metadata only,https://pypi.org/project/kiwisolver/1.5.1/
+exotic,lazy-importer,0.1.0,Apache-2.0,,1,metadata only,https://pypi.org/project/lazy-importer/0.1.0/
+exotic,lazy-loader,0.6,BSD-3-Clause,,1,metadata only,https://pypi.org/project/lazy-loader/0.6/
+exotic,LDTk,1.8.6,see classifier,GNU General Public License v2 (GPLv2),1,review copyleft terms,https://pypi.org/project/LDTk/1.8.6/
+exotic,linkify-it-py,3.0.0,MIT,MIT License,1,metadata only,https://pypi.org/project/linkify-it-py/3.0.0/
+exotic,llvmlite,0.42.0,BSD,,2,metadata only,https://pypi.org/project/llvmlite/0.42.0/
+exotic,lmfit,1.3.4,BSD-3-Clause,,1,metadata only,https://pypi.org/project/lmfit/1.3.4/
+exotic,Markdown,3.11.5,BSD-3-Clause,,1,metadata only,https://pypi.org/project/Markdown/3.11.5/
+exotic,markdown-it-py,4.4.0,MIT-like notice,MIT License,2,metadata only,https://pypi.org/project/markdown-it-py/4.4.0/
+exotic,MarkupSafe,3.0.4,BSD-3-Clause,,1,metadata only,https://pypi.org/project/MarkupSafe/3.0.4/
+exotic,matplotlib,3.9.4,Matplotlib license,Python Software Foundation License,1,metadata only,https://pypi.org/project/matplotlib/3.9.4/
+exotic,mdit-py-plugins,0.8.0,MIT-like notice,MIT License,7,metadata only,https://pypi.org/project/mdit-py-plugins/0.8.0/
+exotic,mdurl,0.1.2,MIT-like notice,MIT License,1,metadata only,https://pypi.org/project/mdurl/0.1.2/
+exotic,more-itertools,11.2.1,MIT,,1,metadata only,https://pypi.org/project/more-itertools/11.2.1/
+exotic,networkx,3.6.1,BSD-3-Clause,,1,metadata only,https://pypi.org/project/networkx/3.6.1/
+exotic,numba,0.59.1,BSD,BSD License,1,metadata only,https://pypi.org/project/numba/0.59.1/
+exotic,numpy,1.26.4,BSD-like notice,BSD License,4,metadata only,https://pypi.org/project/numpy/1.26.4/
+exotic,packaging,26.4,Apache-2.0 OR BSD-2-Clause,,3,metadata only,https://pypi.org/project/packaging/26.4/
+exotic,pandas,2.2.3,BSD-like notice,BSD License,1,metadata only,https://pypi.org/project/pandas/2.2.3/
+exotic,panel,1.5.5,BSD,BSD License,5,metadata only,https://pypi.org/project/panel/1.5.5/
+exotic,param,2.6.0,BSD-3-Clause,BSD License,1,metadata only,https://pypi.org/project/param/2.6.0/
+exotic,patsy,1.0.3,2-clause BSD,BSD License,1,metadata only,https://pypi.org/project/patsy/1.0.3/
+exotic,photutils,2.0.2,BSD-like notice,BSD License,1,metadata only,https://pypi.org/project/photutils/2.0.2/
+exotic,pillow,13.0.0,MIT-CMU,,1,metadata only,https://pypi.org/project/pillow/13.0.0/
+exotic,pip,26.3.1,MIT,,41,metadata only,https://pypi.org/project/pip/26.3.1/
+exotic,pyerfa,2.0.1.5,BSD 3-Clause License,BSD License,1,metadata only,https://pypi.org/project/pyerfa/2.0.1.5/
+exotic,pylightcurve,4.0.4,MIT notice,GNU General Public License v3 (GPLv3),1,GPL classifier conflict,https://pypi.org/project/pylightcurve/4.0.4/
+exotic,pyparsing,3.3.4,MIT,,1,metadata only,https://pypi.org/project/pyparsing/3.3.4/
+exotic,python-dateutil,2.9.0.post0,Dual License,BSD License | Apache Software License,1,metadata only,https://pypi.org/project/python-dateutil/2.9.0.post0/
+exotic,python-version,0.0.2,MIT License,,0,verify upstream,https://pypi.org/project/python-version/0.0.2/
+exotic,pytz,2026.6,MIT,MIT License,1,metadata only,https://pypi.org/project/pytz/2026.6/
+exotic,pyviz_comms,3.0.6,BSD-like notice,BSD License,2,metadata only,https://pypi.org/project/pyviz_comms/3.0.6/
+exotic,pyvo,1.5.3,BSD,BSD License | BSD License,1,metadata only,https://pypi.org/project/pyvo/1.5.3/
+exotic,PyYAML,6.0.5,MIT,MIT License,1,metadata only,https://pypi.org/project/PyYAML/6.0.5/
+exotic,rebound,4.4.11,GPL,GNU General Public License v3 or later (GPLv3+),1,review copyleft terms,https://pypi.org/project/rebound/4.4.11/
+exotic,requests,2.32.5,Apache-2.0,Apache Software License,1,metadata only,https://pypi.org/project/requests/2.32.5/
+exotic,scikit-image,0.24.0,see classifier,BSD License,1,metadata only,https://pypi.org/project/scikit-image/0.24.0/
+exotic,scipy,1.14.1,BSD-like notice,BSD License,5,metadata only,https://pypi.org/project/scipy/1.14.1/
+exotic,semantic-version,2.10.0,BSD,BSD License,1,metadata only,https://pypi.org/project/semantic-version/2.10.0/
+exotic,sep,1.4.1,LGPLv3+,GNU Lesser General Public License v3 or later (LGPLv3+),0,review copyleft terms,https://pypi.org/project/sep/1.4.1/
+exotic,setuptools,84.2.1,MIT,,15,metadata only,https://pypi.org/project/setuptools/84.2.1/
+exotic,six,1.17.0,MIT,MIT License,1,metadata only,https://pypi.org/project/six/1.17.0/
+exotic,soupsieve,4.1.6,MIT,MIT License,1,metadata only,https://pypi.org/project/soupsieve/4.1.6/
+exotic,statsmodels,0.14.6,BSD License,BSD License,3,metadata only,https://pypi.org/project/statsmodels/0.14.6/
+exotic,tenacity,9.2.1,Apache-2.0,,1,metadata only,https://pypi.org/project/tenacity/9.2.1/
+exotic,tifffile,2026.3.3,BSD-3-Clause,,1,metadata only,https://pypi.org/project/tifffile/2026.3.3/
+exotic,tornado,6.6.2,Apache-2.0,Apache Software License,1,metadata only,https://pypi.org/project/tornado/6.6.2/
+exotic,tqdm,4.70.2,MPL-2.0 AND MIT,,1,review copyleft terms,https://pypi.org/project/tqdm/4.70.2/
+exotic,traitlets,5.16.1,BSD-like notice,BSD License,1,metadata only,https://pypi.org/project/traitlets/5.16.1/
+exotic,typing_extensions,4.16.0,PSF-2.0,,1,metadata only,https://pypi.org/project/typing_extensions/4.16.0/
+exotic,tzdata,2026.6,Apache-2.0,,1,metadata only,https://pypi.org/project/tzdata/2026.6/
+exotic,ultranest,3.6.5,GNU General Public License v3,GNU General Public License v3 (GPLv3),1,review copyleft terms,https://pypi.org/project/ultranest/3.6.5/
+exotic,uncertainties,3.3.0,Revised BSD License,BSD License,1,metadata only,https://pypi.org/project/uncertainties/3.3.0/
+exotic,urllib3,2.8.1,MIT,,1,metadata only,https://pypi.org/project/urllib3/2.8.1/
+exotic,webencodings,0.6.1,BSD-like notice,BSD License,1,metadata only,https://pypi.org/project/webencodings/0.6.1/
+exotic,wheel,0.48.0,MIT,,1,metadata only,https://pypi.org/project/wheel/0.48.0/
+exotic,xyzservices,2026.9.1,BSD-3-Clause,,1,metadata only,https://pypi.org/project/xyzservices/2026.9.1/
+exotic,zipp,4.1.2,MIT,,1,metadata only,https://pypi.org/project/zipp/4.1.2/
+figures,contourpy,1.3.3,BSD-like notice,BSD License,1,metadata only,https://pypi.org/project/contourpy/1.3.3/
+figures,cycler,0.12.1,BSD-like notice,BSD License,1,metadata only,https://pypi.org/project/cycler/0.12.1/
+figures,fonttools,4.69.1,MIT,,2,metadata only,https://pypi.org/project/fonttools/4.69.1/
+figures,kiwisolver,1.5.1,BSD-like notice,BSD License,1,metadata only,https://pypi.org/project/kiwisolver/1.5.1/
+figures,matplotlib,3.10.8,Matplotlib license,Python Software Foundation License,1,metadata only,https://pypi.org/project/matplotlib/3.10.8/
+figures,numpy,2.3.5,BSD-like notice,BSD License,4,metadata only,https://pypi.org/project/numpy/2.3.5/
+figures,packaging,26.4,Apache-2.0 OR BSD-2-Clause,,3,metadata only,https://pypi.org/project/packaging/26.4/
+figures,pillow,13.0.0,MIT-CMU,,1,metadata only,https://pypi.org/project/pillow/13.0.0/
+figures,pyparsing,3.3.4,MIT,,1,metadata only,https://pypi.org/project/pyparsing/3.3.4/
+figures,python-dateutil,4.0.0,BSD-3-Clause,,1,metadata only,https://pypi.org/project/python-dateutil/4.0.0/
+figures,tzdata,2026.6,Apache-2.0,,1,metadata only,https://pypi.org/project/tzdata/2026.6/
+records,attrs,26.1.0,MIT,,1,metadata only,https://pypi.org/project/attrs/26.1.0/
+records,jsonschema,4.26.0,MIT,,1,metadata only,https://pypi.org/project/jsonschema/4.26.0/
+records,jsonschema-specifications,2025.9.1,MIT,,1,metadata only,https://pypi.org/project/jsonschema-specifications/2025.9.1/
+records,PyYAML,6.0.3,MIT,MIT License,1,metadata only,https://pypi.org/project/PyYAML/6.0.3/
+records,referencing,0.37.0,MIT,,1,metadata only,https://pypi.org/project/referencing/0.37.0/
+records,rpds-py,2026.9.1,MIT,,1,metadata only,https://pypi.org/project/rpds-py/2026.9.1/
+records,typing_extensions,4.16.0,PSF-2.0,,1,metadata only,https://pypi.org/project/typing_extensions/4.16.0/

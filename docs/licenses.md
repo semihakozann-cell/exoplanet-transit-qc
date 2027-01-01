@@ -1,0 +1,10 @@
+# Licensing and distribution
+
+The [MIT license](../LICENSE) covers the original software, documentation and synthetic fixtures by Semiha Kozan. The licenses of observing data, external libraries and reference materials remain with their holders.
+
+- [EXOTIC 4.3.1](https://pypi.org/project/exotic/4.3.1/) has a proprietary metadata label. Its wheel contains the Caltech license with conditions on source and binary redistribution, preservation of notices and institutional endorsement. Consult the license in the installed distribution and the [upstream license](https://github.com/rzellem/EXOTIC/blob/main/LICENSE). The replay checks the official wheel digest `b938ab4ffea84602b83fe01f8754883f791480dda7156bbcea2f0cafe3ef51b2`. The wheel and upstream sources stay external.
+- PyLightcurve carries an MIT notice and a GPLv3 classifier. Confirm the terms with the maintainers before bundling it. GPL, LGPL or MPL notices also apply to packages including LDTk, UltraNest, REBOUND, barycorrpy, SEP, certifi and tqdm. Review the relevant distributions when building containers or redistributing dependencies.
+- [Inkpaper](https://github.com/semihakozann-cell/inkpaper/blob/v0.1.0/LICENSE) is installed separately under MIT. GitHub Actions uses [checkout](https://github.com/actions/checkout) and [setup-python](https://github.com/actions/setup-python) under their respective upstream terms.
+- The [inventory](dependencies.csv) records distribution metadata, license-file heuristics, classifiers and PyPI references for the three pinned environments. A matching text pattern is an indication for review. For authoritative terms use the license distributed with each package.
+
+Run `python release.py` to inspect the allowlisted files, or `python release.py --zip ../source.zip` for a new local archive. Review `PUBLIC_FILES`, staged changes and the repository history before sharing. Keep identifying headers, account details, private links, logs, FITS, input archives, model caches, curves and local figures outside the repository. See [source credits](sources.md) for scientific attribution.

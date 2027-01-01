@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "record_id": "SYN-paired-v1",
+  "recorded_on": "2027-01-01",
+  "project": "PhenoBlast",
+  "scope": "synthetic",
+  "hypothesis": {
+    "statement": "The average paired difference in time (A minus B) is positive.",
+    "alternative": "The average difference is at most zero.",
+    "endpoint": "A-B",
+    "decision_rule": "Describe the sign of the sample mean.",
+    "timing": "exploratory",
+    "registration": null
+  },
+  "sources": [
+    {
+      "identifier": "phenoblast/example.py",
+      "version": "1",
+      "provider": "Local synthetic example",
+      "accessed": "2027-01-01",
+      "access": "synthetic",
+      "rights": "MIT",
+      "redistribution": "allowed",
+      "sha256": "2bec3674d5245a4ab882b1fd00b1e5e5c5dee2adcdae7cfe51be5c94011bf7f4"
+    }
+  ],
+  "method": {
+    "name": "statistics.mean",
+    "version": "Python 3.12",
+    "seed": null,
+    "parameters": [
+      {
+        "name": "ddof",
+        "value": "1",
+        "unit": "1"
+      }
+    ],
+    "procedure": "Pair A and B in order, then compute the mean and sample standard deviation of the differences."
+  },
+  "conditions": {
+    "design": "Eight simulated pairs",
+    "unit_of_analysis": "pair",
+    "n": 8,
+    "controls": [
+      "A is the reference series"
+    ],
+    "exclusions": "None",
+    "settings": [
+      {
+        "name": "Resolution",
+        "value": "1",
+        "unit": "ms"
+      }
+    ]
+  },
+  "results": [
+    {
+      "endpoint": "A-B",
+      "estimate": 1.5,
+      "unit": "ms",
+      "statistic": "Arithmetic mean of paired differences",
+      "uncertainty": {
+        "kind": "sd",
+        "method": "Sample standard deviation of differences, n−1 denominator",
+        "value": 0.9258200997725514
+      },
+      "classification": "pass",
+      "interpretation": "The simulated sample has a positive mean difference."
+    }
+  ],
+  "quality": {
+    "data": "pass",
+    "inference": "inconclusive",
+    "rationale": [
+      "The software check passed."
+    ],
+    "limitations": [
+      "The example describes the simulated sample only. SD measures dispersion across pairs."
+    ]
+  },
+  "github": {
+    "state": "unpublished",
+    "repository": null,
+    "tag": null,
+    "commit": null
+  },
+  "reproduction": {
+    "runtime": "Python 3.12.16",
+    "environment_locks": [
+      {
+        "path": "locks/records.lock",
+        "sha256": "a5c67f8b85a4577890b8e6cbaab4b7f45d444d4626016a333f385b986e3a66f9"
+      }
+    ],
+    "commands": [
+      "python -m phenoblast.example",
+      "python -m phenoblast.validate phenoblast/example.json"
+    ],
+    "expected_outputs": [
+      "One JSON record on standard output"
+    ],
+    "check": "Output matches example.json with a mean difference of 1.5 ms."
+  },
+  "disclosure": {
+    "visibility": "public_candidate",
+    "contains_private_data": false,
+    "review": "All inputs are synthetic."
+  }
+}

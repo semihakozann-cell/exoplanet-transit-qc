@@ -1,0 +1,712 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PhenoBlast research record 1.0.0",
+  "description": "Local, hypothesis-oriented analysis record. No service endpoint or execution semantics.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "record_id",
+    "recorded_on",
+    "project",
+    "scope",
+    "hypothesis",
+    "sources",
+    "method",
+    "conditions",
+    "results",
+    "quality",
+    "github",
+    "reproduction",
+    "disclosure"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "record_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{2,99}$"
+    },
+    "recorded_on": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "project": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "scope": {
+      "enum": [
+        "synthetic",
+        "observational",
+        "experimental",
+        "computational"
+      ]
+    },
+    "hypothesis": {
+      "type": "object",
+      "required": [
+        "statement",
+        "alternative",
+        "endpoint",
+        "decision_rule",
+        "timing",
+        "registration"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "statement": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "alternative": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "endpoint": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "decision_rule": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "timing": {
+          "enum": [
+            "preregistered",
+            "prospective",
+            "retrospective",
+            "exploratory"
+          ]
+        },
+        "registration": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "identifier",
+          "version",
+          "provider",
+          "accessed",
+          "access",
+          "rights",
+          "redistribution",
+          "sha256"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "identifier": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "version": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "provider": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "accessed": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "access": {
+            "enum": [
+              "open",
+              "controlled",
+              "private",
+              "synthetic"
+            ]
+          },
+          "rights": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "redistribution": {
+            "enum": [
+              "allowed",
+              "restricted",
+              "unknown"
+            ]
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    "method": {
+      "type": "object",
+      "required": [
+        "name",
+        "version",
+        "parameters",
+        "seed",
+        "procedure"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "version": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "parameters": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "value",
+              "unit"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "value": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "unit": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            }
+          }
+        },
+        "seed": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "procedure": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      }
+    },
+    "conditions": {
+      "type": "object",
+      "required": [
+        "design",
+        "unit_of_analysis",
+        "n",
+        "controls",
+        "exclusions",
+        "settings"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "design": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "unit_of_analysis": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "n": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "controls": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "exclusions": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "settings": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "value",
+              "unit"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "value": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "unit": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            }
+          }
+        }
+      }
+    },
+    "results": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "endpoint",
+          "estimate",
+          "unit",
+          "statistic",
+          "uncertainty",
+          "classification",
+          "interpretation"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "endpoint": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "estimate": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "unit": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "statistic": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uncertainty": {
+            "oneOf": [
+              {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "method",
+                  "level",
+                  "lower",
+                  "upper"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "confidence",
+                      "credible",
+                      "percentile",
+                      "range"
+                    ]
+                  },
+                  "method": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "level": {
+                    "anyOf": [
+                      {
+                        "type": "number",
+                        "exclusiveMinimum": 0,
+                        "exclusiveMaximum": 1
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "lower": {
+                    "type": "number"
+                  },
+                  "upper": {
+                    "type": "number"
+                  }
+                },
+                "if": {
+                  "properties": {
+                    "kind": {
+                      "const": "range"
+                    }
+                  }
+                },
+                "then": {
+                  "properties": {
+                    "level": {
+                      "type": "null"
+                    }
+                  }
+                },
+                "else": {
+                  "properties": {
+                    "level": {
+                      "type": "number"
+                    }
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "method",
+                  "value"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "kind": {
+                    "enum": [
+                      "sd",
+                      "se",
+                      "mad",
+                      "resolution"
+                    ]
+                  },
+                  "method": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "value": {
+                    "type": "number",
+                    "minimum": 0
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "required": [
+                  "kind",
+                  "reason"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "kind": {
+                    "const": "unavailable"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            ]
+          },
+          "classification": {
+            "enum": [
+              "pass",
+              "marginal",
+              "inconclusive",
+              "invalid"
+            ]
+          },
+          "interpretation": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "quality": {
+      "type": "object",
+      "required": [
+        "data",
+        "inference",
+        "rationale",
+        "limitations"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "data": {
+          "enum": [
+            "pass",
+            "marginal",
+            "inconclusive",
+            "invalid"
+          ]
+        },
+        "inference": {
+          "enum": [
+            "pass",
+            "marginal",
+            "inconclusive",
+            "invalid"
+          ]
+        },
+        "rationale": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "github": {
+      "type": "object",
+      "required": [
+        "state",
+        "repository",
+        "tag",
+        "commit"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "state": {
+          "enum": [
+            "unpublished",
+            "released"
+          ]
+        },
+        "repository": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^https://github\\.com/[A-Za-z0-9-]+/[A-Za-z0-9_.-]+$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "tag": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._+-]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "commit": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^(?:[a-f0-9]{40}|[a-f0-9]{64})$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "if": {
+        "properties": {
+          "state": {
+            "const": "released"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "repository": {
+            "type": "string"
+          },
+          "tag": {
+            "type": "string"
+          },
+          "commit": {
+            "type": "string"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "repository": {
+            "type": "null"
+          },
+          "tag": {
+            "type": "null"
+          },
+          "commit": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    "reproduction": {
+      "type": "object",
+      "required": [
+        "runtime",
+        "environment_locks",
+        "commands",
+        "expected_outputs",
+        "check"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "runtime": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "environment_locks": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "sha256"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "path": {
+                "type": "string",
+                "pattern": "^(?!.*\\.\\.)[a-zA-Z0-9_-][a-zA-Z0-9_.\\-/]*\\.lock$"
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            }
+          }
+        },
+        "commands": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "expected_outputs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "check": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      }
+    },
+    "disclosure": {
+      "type": "object",
+      "required": [
+        "visibility",
+        "contains_private_data",
+        "review"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "visibility": {
+          "enum": [
+            "local",
+            "public_candidate"
+          ]
+        },
+        "contains_private_data": {
+          "type": "boolean"
+        },
+        "review": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "hypothesis": {
+            "properties": {
+              "timing": {
+                "const": "preregistered"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "hypothesis": {
+            "properties": {
+              "registration": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "disclosure": {
+            "properties": {
+              "visibility": {
+                "const": "public_candidate"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "disclosure": {
+            "properties": {
+              "contains_private_data": {
+                "const": false
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

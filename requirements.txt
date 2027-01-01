@@ -1,0 +1,1 @@
+inkpaper @ git+https://github.com/semihakozann-cell/inkpaper.git@v0.1.0
